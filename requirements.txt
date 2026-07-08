@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+langchain
+langchain-groq
+python-docx
+python-dotenv
+pydantic
+langchain_tavily
